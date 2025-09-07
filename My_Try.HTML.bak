@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styel.css">
+    <title>HomeQar</title>
+</head>
+
+<body>
+    <header>
+        <div class="start-header">
+            <div class="logo">Home<span>Q</span>ar</div>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">AiCreate</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="end-header">
+            <i class="fa-brands fa-searchengin"></i>
+            <form action="#" method="get" autocomplete="off">
+                <input type="search" placeholder="Search Your Home" name="search">
+                <a href="#">Sign in</a>
+            </form>
+        </div>
+
+    </header>
+    <main>
+        <h1>Your Dream Home Awaits</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eveniet, quae vitae! Vero nulla atque asperiores?</p>
+        <button type="button">Get satart for free</button>
+    </main>
+    <div class="contauiner-imag">
+        <div class="card card-1"></div>
+        <div class="card card-2"></div>
+        <div class="card card-3"></div>
+        <div class="card card-4"></div>
+    </div>
+
+    <script src="https://kit.fontawesome.com/9e9696f065.js" crossorigin="anonymous"></script>
+</body>
+
+</html>

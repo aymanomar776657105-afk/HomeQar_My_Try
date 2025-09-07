@@ -1,0 +1,266 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: #fff;
+    font-family: sans-serif;
+}
+
+
+/*                                                                  العناصر الرئيسيه */
+body {
+    background-color: black;
+    width: 100%;
+    height: 100vh;
+    padding: 0 5%;
+}
+
+body::before , body::after{
+    content: '';
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: var(--font-color);
+    position: absolute;
+    right: 0%;
+    filter: blur(120px);
+}
+
+body::after{
+    right: unset;
+    top: unset;
+    bottom: -10px;
+    left: -20px;
+}
+
+header {
+    height: 10%;
+    width: 100%;
+    /* background-color: antiquewhite; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* position: fixed; */
+}
+
+/* main {
+    height: 20%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* background-color: rgb(202, 152, 87); 
+}*/
+
+:root {
+    --font-color: #e79b44;
+}
+
+
+/*                                                              .start-header */
+.start-header {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    /* background-color: brown; */
+    /* width: 50%; */
+}
+
+.start-header .logo {
+    font-weight: 700;
+}
+
+.start-header .logo span {
+    color: var(--font-color);
+}
+
+.start-header nav ul li {
+    display: inline-block;
+    font-size: 12px;
+    padding-left: 15px;
+}
+
+.start-header nav ul li a {
+    text-decoration: none;
+    opacity: 0.5;
+}
+
+.start-header nav ul li a:hover {
+    /* color: #fff; */
+    color: var(--font-color);
+    opacity: 1;
+}
+
+
+/*                                                                                  .end-header */
+.end-header {
+    position: relative;
+}
+
+.end-header form {
+    display: flex;
+    /* position: relative; */
+    /* align-items: center; */
+    gap: 30px;
+}
+
+.end-header i {
+    font-size: 11px;
+    /* opacity: 0.5; */
+    position: absolute;
+    top: 8px;
+    left: 15px;
+    /* z-index: 1; */
+
+}
+
+.end-header form input {
+    width: 250px;
+    border-radius: 20px;
+    border: none;
+    padding: 3px 30px;
+    outline: none;
+    color: rgb(232, 221, 221);
+    background-color: #2a2a2a;
+}
+
+.end-header form ::placeholder {
+    font-size: 12px;
+    text-align: center;
+}
+
+.end-header a {
+    text-decoration: none;
+    font-size: 12px;
+    /* background-color: #2a2a2a;
+    border-radius: 20px;
+    width: 60px;
+    height: 30px;
+    text-align: center;
+    padding-top: 7px; */
+}
+
+.end-header a:hover {
+    color: var(--font-color);
+}
+
+/*                                      the main part                           */
+
+main {
+    height: 20%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+    line-height: 30px;
+    font-size: small;
+    position: relative;
+    left: 250px;
+    top: 40px;
+    /* background-color:blue; */
+}
+
+main p {
+    opacity: 0.5;
+}
+
+main button {
+    background-color: var(--font-color);
+    width: 40%;
+    height: 30px;
+    padding: 5px 20px;
+    border-radius: 20px;
+    color: black;
+    font-weight: 600;
+    border: 1px solid --font-color;
+    /* border: none; */
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+main button:hover {
+    background-color: transparent;
+    color: var(--font-color);
+    /* background-color: black; */
+    border: 2px solid --font-color;
+    border: none;
+}
+
+/*                                                  contaner imag                    */
+.contauiner-imag {
+    height: 70%;
+    width: 100%;
+    position: relative;
+    /* background-color: rgb(207, 182, 149); */
+}
+
+.card {
+    width: 100px;
+    height: 150px;
+    /* background-color: #e79b44; */
+    /* margin: 10px; */
+    border-radius: 20px;
+    background-position: center;
+    background-size: cover;
+}
+
+.card-1 {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    height: 90%;
+}
+
+.card-2 {
+    background-image: url(/images/11.jpeg);
+
+
+    position: absolute;
+    left: 85%;
+    top: -5%;
+    width: 150px;
+    height: 200px;
+}
+
+.card-3 {
+    background-image: url(/images/33.jpeg);
+
+    position: absolute;
+    left: 10%;
+    top: -5%;
+    height: 200px;
+    width: 200px;
+    /* z-index: -1; */
+    /* background-color: blue; */
+}
+
+.card-4 {
+    background-image: url(/images/22.jpeg);
+    position: absolute;
+    
+    top: 60%;
+    left: 10%;
+    width: 100px;
+    height: 100px;
+}
+
+@media (max-width:1150px){
+    .card-2 ,.card-3,.card-4{
+        display: none;
+    }
+    main button{
+        margin-bottom: 20px;
+    }
+    main{
+        width: 650px
+    };
+    .card-1{
+        width: 100vw;
+        background-color: #2a2a2a;
+    }
+
+    
+}
